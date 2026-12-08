@@ -1,4 +1,3 @@
-[script.js](https://github.com/user-attachments/files/36022116/script.js)
 const header = document.querySelector('header');
 const texto2 = document.querySelector('.texto2');
 
