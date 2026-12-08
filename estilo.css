@@ -3,16 +3,13 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;  
-  max-width: 100%;
 }
 
- body{
+body{
+    
     overflow-x: hidden;
-  max-width: 100%;
-  margin: 0;
-  padding: 0;
-  position: relative;
-  
+    max-width: 100%;
+    
 }
 
 header{
@@ -35,7 +32,7 @@ header{
     position: fixed;
     z-index: 999;
     transition: opacity 0.3s ease;
-    right: 25px;
+    right: 15px;
     left: auto;
 
 }
@@ -54,6 +51,8 @@ header{
     display: flex;
     flex-direction: column;
     align-items: center;
+    width: 100%;
+    padding: 0 15px;
 }
 .texto1 h4{
     text-align: center;
@@ -63,8 +62,8 @@ header{
     background-color: rgb(155, 153, 153);
     display: flex;
     width: 100%;
-    padding: 20px 30px;
-    gap: 0px;
+    padding: 20px 15px;
+    gap: 10px;
     justify-content: center;
     flex-wrap: wrap;
 }
@@ -77,12 +76,13 @@ header{
 }
 .foto2{
     max-width: 100%;    
-    margin: 0 px;
+    margin: 0;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
     gap: 80px;
+    padding: 20px 15px;
     background-color: rgb(155, 153, 153) ;
     width: 100%;
 }
@@ -122,7 +122,7 @@ header{
     display: flex;
     width: 100%;
     padding: 20px 30px;
-    justify-content: ;
+    justify-content: center;
     flex-wrap: wrap;
 }
 .texto3 h3{
@@ -134,10 +134,11 @@ header{
     align-items: center;
     gap: 25px;
     width: 100%;
-    margin: 20px;
+    margin: 20px 0;
+    padding: 0 15px;
 }
 .foto3 img{
-    max-width: 75%;
+    max-width: 100%;
     height: auto;
     transition: transform 0.3s ease;
 }
@@ -151,7 +152,7 @@ header{
     align-items: center;
      width: 100%;
     padding: 20px 30px;
-    justify-content: ;
+    justify-content: center;
     flex-wrap: wrap;
 }
 .foto4{
@@ -160,10 +161,12 @@ header{
     align-items: center;
     gap: 25px;
     width: 100%;
-    margin: 20px;
+    margin: 20px 0;
+    padding: 0 15px;
+    flex-wrap: wrap;
 }
 .foto4 img{
-     max-width: 75%;
+     max-width: 100%;
     height: auto;
     transition: transform 0.3s ease;
 }
@@ -177,13 +180,13 @@ header{
     flex-direction: column;
     align-items: center;
      width: 100%;
-    padding: 20px 30px;
+    padding: 20px 15px;
     flex-wrap: wrap;
     text-align: center;
 }
 .texto5 h3{
     color: blue;
-    max-width: 75%;
+    max-width: 100%;
 }
 .texto5 p{
    text-decoration: underline;
@@ -197,6 +200,9 @@ header{
      justify-content: center;
     align-items: center;
     margin: 0;
+    width: 100%;
+    flex-wrap: wrap;
+    padding: 15px;
 }
 .foto5 img{
      max-width: 100%;
@@ -214,7 +220,7 @@ header{
     flex-direction: column;
     align-items: center;
      width: 100%;
-    padding: 20px 30px;
+    padding: 20px 15px;
     flex-wrap: wrap;
 }
 .foto6{
@@ -222,6 +228,9 @@ header{
     display: flex;
      justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 15px;
 }
 .foto6 img{
      max-width: 100%;
@@ -236,7 +245,7 @@ header{
      display: flex;
     flex-direction: column;   
      width: 100%;
-    padding: 20px 30px;
+    padding: 20px 15px;
     flex-wrap: wrap;  
 }
 .texto7 h3{
@@ -248,10 +257,11 @@ header{
     align-items: center;
     gap: 25px;
     width: 100%;
-    margin: 20px;  
+    margin: 20px 0;
+    padding: 0 15px;  
 }
 .foto7 img{
-     max-width: 75%;
+     max-width: 100%;
     height: auto;
     transition: transform 0.3s ease;
 }
@@ -263,7 +273,7 @@ header{
      display: flex;
     flex-direction: column;   
      width: 100%;
-    padding: 20px 30px;
+    padding: 20px 15px;
     flex-wrap: wrap;  
 }
 
@@ -271,12 +281,14 @@ header{
    display: flex;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     gap: 25px;
     width: 100%;
-    margin: 20px;  
+    margin: 20px 0;
+    padding: 0 15px;  
 }
 .foto8 img{
-   max-width: 75%;
+   max-width: 100%;
     height: auto;  
     transition: transform 0.3s ease;
 }
@@ -286,12 +298,11 @@ header{
 
 .texto9{
     background-color: rgb(3, 3, 228);
-    padding: 2%;
        display: flex;
     flex-direction: column;
     align-items: center;
      width: 100%;
-    padding: 20px 30px;
+    padding: 20px 15px;
     flex-wrap: wrap;
      width: 100%;  
 }
@@ -306,7 +317,8 @@ header{
     align-items: center;
     gap: 20px;
     width: 100%;
-    margin: 20px;    
+    margin: 20px 0;
+    padding: 0 15px;    
 }
 .texto10 img{
     max-width: 100%;
@@ -321,13 +333,10 @@ footer{
     flex-direction: column;
     align-items: center;
      width: 100%;
-    padding: 5px 30px;
+    padding: 15px;
     flex-wrap: wrap;
 }
 
-*{
-    box-sixing: border-box;
-}
 p, h1, h2, h3, div, section{
     word-wrap: break-word;
     overflow-wrap: break-word;
@@ -335,10 +344,17 @@ p, h1, h2, h3, div, section{
 
 /* Vista para celulares (pasa a 2 columnas para que no queden minúsculas) */
 @media (max-width: 768px) {
+    header {
+        width: 100%;
+    }
+    .foto2 {
+        gap: 25px;
+    }
   .contenedor-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-}    
+}
+  
 @media (max-width: 480px) {
   .contenedor-grid {
     grid-template-columns: 1fr;
