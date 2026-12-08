@@ -178,7 +178,7 @@ header{
 }
 .texto5 h3{
     color: blue;
-    max-width: 100%;
+    max-width: 75%;
 }
 .texto5 p{
    text-decoration: underline;
@@ -194,7 +194,7 @@ header{
     margin: 0;
 }
 .foto5 img{
-     max-width: 100%;
+     max-width: 75%;
     height: auto;
     align-items: center;
     transition: transform 0.3s ease;
