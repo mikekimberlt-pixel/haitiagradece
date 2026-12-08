@@ -344,12 +344,7 @@ p, h1, h2, h3, div, section{
 
 /* Vista para celulares (pasa a 2 columnas para que no queden minúsculas) */
 @media (max-width: 768px) {
-    header {
-        width: 0;
-    }
-    .foto2 {
-        gap: 25px;
-    }
+   
   .contenedor-grid {
     grid-template-columns: repeat(2, 1fr);
   }
