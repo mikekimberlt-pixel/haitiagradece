@@ -1,0 +1,341 @@
+*{
+  
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;  
+}
+
+body{
+    
+    overflow-x: hidden;
+}
+
+header{
+    background-color: black;
+    width: 25%;
+    min-width: 220px;
+    color: white;
+    padding: 20px;
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    transition: opacity 0.1s linear;
+
+}
+
+.contenedor-bajar{
+    padding: 10px;
+    text-align: right;
+    position: fixed;
+    z-index: 999;
+    transition: opacity 0.3s ease;
+    right: 25px;
+    left: auto;
+
+}
+.contenedor-subir{
+    padding: 10px;
+    text-align: right;
+}
+
+.texto{
+    margin: auto;
+    padding: 0%;
+    
+}
+
+.texto1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.texto1 h4{
+    text-align: center;
+}
+
+.texto2{
+    background-color: rgb(155, 153, 153);
+    display: flex;
+    width: 100%;
+    padding: 20px 30px;
+    gap: 0px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.texto2 h1{
+    text-align: center;
+}
+.texto2 h4{
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+.foto2{
+    max-width: 100%;    
+    margin: 0 px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 80px;
+    background-color: rgb(155, 153, 153) ;
+    width: 100%;
+}
+.boton-foto img{
+    transition: transform 0.3s ease;
+    animation: bailar 3.0s ease-in-out infinite;
+}
+.foto2 .boton-foto:nth-child(2) img {
+  animation-delay: 0.2s;
+}
+
+.foto2 .boton-foto:nth-child(3) img {
+  animation-delay: 0.4s;
+}
+
+/* Pasos del baile: salta y se inclina de lado a lado */
+@keyframes bailar {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-10px) rotate(-12deg);
+  }
+  50% {
+    transform: translateY(0) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-10px) rotate(12deg);
+  }
+}
+.boton-foto:hover img{
+    animation-play-state: paused;
+    transform: scale(1.18);
+}
+
+.texto3{
+    display: flex;
+    width: 100%;
+    padding: 20px 30px;
+    justify-content: ;
+    flex-wrap: wrap;
+}
+.texto3 h3{
+    color: red;
+}
+.foto3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    margin: 20px;
+}
+.foto3 img{
+    max-width: 75%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+.foto3 img:hover{
+    transform: scale(1.08);
+}
+
+.texto4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     width: 100%;
+    padding: 20px 30px;
+    justify-content: ;
+    flex-wrap: wrap;
+}
+.foto4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    margin: 20px;
+}
+.foto4 img{
+     max-width: 75%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+.foto4 img:hover{
+    transform: scale(1.08);
+}
+
+.texto5{
+    background-color: rgb(230, 214, 214);
+      display: flex;
+    flex-direction: column;
+    align-items: center;
+     width: 100%;
+    padding: 20px 30px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+.texto5 h3{
+    color: blue;
+    max-width: 100%;
+}
+.texto5 p{
+   text-decoration: underline;
+    text-underline-offset: 6px; 
+    text-align: center;
+    max-width: 100%;
+}
+.foto5{
+    background-color:  rgb(230, 214, 214);
+    display: flex;
+     justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+.foto5 img{
+     max-width: 100%;
+    height: auto;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+.foto5 img:hover{
+    transform: scale(1.08);
+}
+
+.texto6{
+    background-color:rgb(230, 214, 214) ;
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+     width: 100%;
+    padding: 20px 30px;
+    flex-wrap: wrap;
+}
+.foto6{
+    background-color:  rgb(230, 214, 214);
+    display: flex;
+     justify-content: center;
+    align-items: center;
+}
+.foto6 img{
+     max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+.foto6 img:hover{
+    transform: scale(1.08);
+}
+
+.texto7{
+     display: flex;
+    flex-direction: column;   
+     width: 100%;
+    padding: 20px 30px;
+    flex-wrap: wrap;  
+}
+.texto7 h3{
+    color: red;
+}
+.foto7{
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    margin: 20px;  
+}
+.foto7 img{
+     max-width: 75%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+.foto7 img:hover{
+    transform: scale(1.08);
+}
+
+.texto8{
+     display: flex;
+    flex-direction: column;   
+     width: 100%;
+    padding: 20px 30px;
+    flex-wrap: wrap;  
+}
+
+.foto8{
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    margin: 20px;  
+}
+.foto8 img{
+   max-width: 75%;
+    height: auto;  
+    transition: transform 0.3s ease;
+}
+.foto8 img:hover{
+    transform: scale(1.08);
+}
+
+.texto9{
+    background-color: rgb(3, 3, 228);
+    padding: 2%;
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+     width: 100%;
+    padding: 20px 30px;
+    flex-wrap: wrap;
+     width: 100%;  
+}
+.texto9 h1{
+    text-align: center;
+    color: white;
+}
+
+.texto10{
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin: 20px;    
+}
+.texto10 img{
+    max-width: 100%;
+    height: auto;
+}
+
+footer{
+    text-align: center;
+    background-color: red;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     width: 100%;
+    padding: 5px 30px;
+    flex-wrap: wrap;
+}
+
+*{
+    box-sixing: border-box;
+}
+p, h1, h2, h3, div, section{
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* Vista para celulares (pasa a 2 columnas para que no queden minúsculas) */
+@media (max-width: 768px) {
+  .contenedor-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}    
+@media (max-width: 480px) {
+  .contenedor-grid {
+    grid-template-columns: 1fr;
+  }
+}
